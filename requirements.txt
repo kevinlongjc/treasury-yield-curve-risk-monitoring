@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+factor-analyzer
+statsmodels
+plotly
+jupyter
+notebook
